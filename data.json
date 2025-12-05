@@ -1,0 +1,20 @@
+{
+    "url": "https://ejemplo.com/pagina-con-imagenes",
+    "userProfile": {
+        "daltonismType": "deuteranopia",
+        "preferences": {
+            "contrastLevel": "high",
+            "fontSize": "medium"
+        }
+    },
+    "elementsToAnalyze": [
+        {
+            "id": "img1",
+            "src": "path/to/image1.jpg"
+        },
+        {
+            "id": "chart1",
+            "data": "..."
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "pageTitle": "Título de la Página Adaptado",
+    "adaptedElements": [
+        {
+            "id": "img1",
+            "originalSrc": "path/to/image1.jpg",
+            "adaptedSrc": "path/to/adapted_image1.jpg",
+            "description": "Una imagen de un semáforo con luces rojas, amarillas y verdes. Las luces están etiquetadas para indicar su función.",
+            "semanticMetadata": {
+                "@context": "http://schema.org",
+                "@type": "ImageObject",
+                "caption": "Semáforo con etiquetado de colores para daltonismo",
+                "colorPalette": [
+                    {
+                        "colorName": "Rojo",
+                        "hex": "#FF0000",
+                        "adaptedHex": "#00FF00"
+                    },
+                    {
+                        "colorName": "Amarillo",
+                        "hex": "#FFFF00",
+                        "adaptedHex": "#FFFF00"
+                    },
+                    {
+                        "colorName": "Verde",
+                        "hex": "#00FF00",
+                        "adaptedHex": "#0000FF"
+                    }
+                ]
+            },
+            "cssFilters": "filter: sepia(100%) hue-rotate(90deg);"
+        },
+        {
+            "id": "chart1",
+            "description": "Un gráfico de barras que muestra ventas trimestrales. La barra superior representa el primer trimestre (azul), la segunda el segundo (naranja)...",
+            "semanticMetadata": {
+                "@context": "http://schema.org",
+                "@type": "DataFeed",
+                "name": "Gráfico de Ventas Trimestrales",
+                "description": "Datos de ventas para los cuatro trimestres delaño."
+            },
+            "colorMappings": [
+                {
+                    "original": "#FF0000",
+                    "adapted": "#00FF00",
+                    "label": "Q1"
+                },
+                {
+                    "original": "#00FF00",
+                    "adapted": "#0000FF",
+                    "label": "Q2"
+                }
+            ]
+        }
+    ]
+}
